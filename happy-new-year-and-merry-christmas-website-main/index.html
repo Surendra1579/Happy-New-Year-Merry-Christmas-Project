@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/logo.png">
+    <!-- Animate.css-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind.config.js"></script>
+    <!-- Title -->
+    <title>Happy New Year & Merry Christmas</title>
+</head>
+
+<body class="bg-red-500 font-Chewy min-h-screen flex flex-col justify-center items-center text-white overflow-x-hidden">
+    <!-- Hero Section -->
+    <header id="homeSection" class="relative w-full h-screen flex flex-col items-center justify-center">
+        <div class="absolute inset-0 bg-hero bg-cover bg-center brightness-50 z-0"></div>
+        <!-- Navbar -->
+        <nav class="absolute top-8 z-10 w-full">
+            <ul class="flex mx-auto items-center justify-center text-2xl">
+                <li class="mr-3"><a href="#giftsSection">Gifts</a></li>
+                <li><a href="#homeSection"><img src="assets/images/logo.png" alt="Logo" class="w-[100px]"></a></li>
+                <li class="ml-3"><a href="#contactSection">Contact</a></li>
+            </ul>
+        </nav>
+        <h1 class="animate__animated animate__fadeInDown relative z-10 lg:text-8xl md:text-6xl text-3xl text-center text-white">
+            Happy New Year <br> & Merry Christmas
+        </h1>
+    </header>
+
+    <!-- Main Section -->
+    <main class="p-4">
+
+        <!-- About Section -->
+        <section id="aboutSection" class="container mx-auto my-10">
+            <h2 class="text-center text-6xl my-4">About</h2>
+            <h3 class="text-center text-lg my-2">Celebrate the season with love, laughter, and cherished traditions.</h3>
+            <div class="flex md:flex-row flex-col justify-center items-center">
+                <p id="aboutText" class="md:text-xl text-lg w-full md:w-1/2 text-center md:text-left md:order-1 order-2 p-4">
+                    The holiday season is more than just a time for gifts and festivities—it’s a moment to pause, reflect,
+                    and celebrate the bonds that bring us together. Christmas fills our hearts with warmth, love, and the joy
+                    of giving, while the New Year inspires us to embrace fresh beginnings and exciting possibilities. From
+                    twinkling lights and heartfelt traditions to shared laughter and dreams for the future, we’re here to
+                    make your celebrations even more memorable.
+                </p>
+                <img id="aboutImage" src="assets/images/santa.png" alt="Santa"
+                    class="w-full md:w-1/2 md:order-2 order-1 p-4">
+            </div>
+        </section>
+
+        <!-- Gifts Section -->
+        <section id="giftsSection" class="container mx-auto my-36">
+            <h2 class="text-center text-6xl my-4">Gifts</h2>
+            <h3 class="text-center text-lg my-2">Spread joy this season with gifts that inspire celebration!</h3>
+            <div class="flex md:flex-row flex-col gap-4 my-20">
+
+                <!-- Stickers -->
+                <div id="giftFirst" class="text-center flex flex-col justify-center items-center">
+                    <img src="assets/images/gift-sticker-1.png" alt="Sticker"
+                        class="md:w-[250px] w-[200px] cursor-pointer transition-transform duration-300 transform hover:scale-110">
+                    <p class="text-xl my-2">Stickers</p>
+                    <p class="text-lg">
+                        Add a touch of festive magic to your celebrations with delightful collection of Christmas and New
+                        Year stickers!
+                    </p>
+                    <a href="#stickersSection"
+                        class="border-white border-[2px] px-4 py-2 rounded-tl-xl rounded-br-xl my-5">Explore Stickers</a>
+                </div>
+
+                <!-- Gallery -->
+                <div id="giftThird" class="text-center flex flex-col justify-center items-center">
+                    <img src="assets/images/gift-sticker-3.png" alt="Gallery"
+                        class="md:w-[250px] w-[200px] cursor-pointer transition-transform duration-300 transform hover:scale-110">
+                    <p class="text-xl my-2">Gallery</p>
+                    <p class="text-lg">
+                        Explore festive gallery filled with joyful moments, sparkling decorations, and unforgettable
+                        memories from this holiday season!
+                    </p>
+                    <a href="#gallerySection"
+                        class="border-white border-[2px] px-4 py-2 rounded-tl-xl rounded-br-xl my-5">Explore Gallery</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Stickers Section -->
+        <section id="stickersSection" class="container mx-auto my-36">
+            <h2 class="text-center text-6xl my-4">Stickers</h2>
+            <h3 class="text-center text-lg my-2">Brighten your holiday moments with our festive sticker collection!</h3>
+            <div class="flex flex-col">
+                <div class="flex md:flex-row flex-col justify-center items-center md:my-10 mt-5">
+                    <img src="assets/images/sticker-1.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-2.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-3.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-4.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                </div>
+                <div class="flex md:flex-row flex-col justify-center items-center md:my-10 mb-5">
+                    <img src="assets/images/sticker-5.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-6.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-7.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                    <img src="assets/images/sticker-8.png" class="lg:w-[250px] w-[150px] hover:scale-110 transition-transform">
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallerySection" class="container mx-auto my-36">
+            <h2 class="text-center text-6xl my-4">Gallery</h2>
+            <h3 class="text-center text-lg my-5">Capture the magic of the season through our festive moments!</h3>
+            <div class="flex md:flex-row flex-col justify-center items-center gap-8">
+                <img src="assets/images/gallery-1.jpg"
+                    class="lg:w-[300px] md:w-[230px] w-[200px] rounded-xl hover:scale-110 transition-transform">
+                <img src="assets/images/gallery-2.jpg"
+                    class="lg:w-[300px] md:w-[230px] w-[200px] rounded-xl hover:scale-110 transition-transform">
+                <img src="assets/images/gallery-3.jpg"
+                    class="lg:w-[300px] md:w-[230px] w-[200px] rounded-xl hover:scale-110 transition-transform">
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contactSection" class="container mx-auto my-36">
+            <h2 class="text-center text-6xl my-5">Contact</h2>
+            <h3 class="text-center text-lg my-5">Share your holiday wishes with us—we'd love to hear from you!</h3>
+            <div class="flex md:flex-row flex-col justify-center items-center my-20">
+                <form class="flex flex-col md:order-1 order-2">
+                    <label class="text-xl my-2">Name</label>
+                    <input type="text" placeholder="Enter your name..."
+                        class="w-[250px] h-[40px] px-4 rounded-xl border-2 border-white bg-transparent placeholder:text-white">
+                    <label class="text-xl my-2">Email</label>
+                    <input type="email" placeholder="Santa needs to contact you..."
+                        class="w-[250px] h-[40px] px-4 rounded-xl border-2 border-white bg-transparent placeholder:text-white">
+                    <label class="text-xl my-2">Message</label>
+                    <textarea placeholder="Tell us your christmas wish..."
+                        class="w-[250px] h-[200px] p-4 rounded-xl border-2 border-white bg-transparent placeholder:text-white"></textarea>
+                    <button type="submit" class="text-xl my-2">Submit</button>
+                </form>
+                <img src="assets/images/contact-img.png" alt="Contact"
+                    class="md:order-2 order-1 md:mb-0 mb-20 rounded-b-full">
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="flex flex-col justify-center items-center p-5">
+        <a href="#homeSection"><img src="assets/images/logo.png" class="w-[75px]"></a>
+        <p>Powered by Surendra</p>
+    </footer>
+
+    <!-- Background Music -->
+    <iframe class="hidden"
+        src="https://www.youtube.com/embed/g-OF7KGyDis?autoplay=1&loop=1&playlist=g-OF7KGyDis"
+        allow="autoplay"></iframe>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
